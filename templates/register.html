@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav>
+    <a href="/">Home</a>
+    <a href="/camps">Camp Details</a>
+    <a href="/register">Registration</a>
+    <a href="/contact">Contact</a>
+</nav>
+
+<div class="container">
+
+<h1>Camp Registration Form</h1>
+
+<form method="POST">
+
+    <input type="text" name="name" placeholder="Enter Name" required>
+
+    <input type="number" name="age" placeholder="Enter Age" required>
+
+    <input type="text" name="contact" placeholder="Enter Contact Number" required>
+
+    <select name="camp" required>
+        <option value="">Select Camp</option>
+        <option>General Health Camp</option>
+        <option>Eye Checkup Camp</option>
+        <option>Dental Camp</option>
+    </select>
+
+    <button type="submit">Register</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
